@@ -17,8 +17,10 @@ public class App {
 			ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("com/configuration/config.xml");
 			System.out.println("Ioc created ");
 			Student stu = context.getBean(Student.class);
-			System.out.println(stu);
+			System.out.println(stu); 
 			context.close();
+			  
+			
 
 //		System.out.println("Ioc conatiner created ");
 //		Student student = context.getBean(Student.class);
