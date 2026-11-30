@@ -1,0 +1,10 @@
+package com.coders.Spring_Project_1;
+
+public class Student {
+	int id;
+	String name;
+	int age;
+	Adress adress;
+	
+
+}

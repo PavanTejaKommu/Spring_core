@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+           
+           
+           
+           <bean name="adress"   class="com.coders.Spring_Project_1.Adress">
+           
+           <constructor-arg value="23" index="0" />
+           <constructor-arg value="Ghandi Nager" index="1" />
+           <constructor-arg value="Hanuman Temple" index="2" />
+           <constructor-arg value="Hyderabad" index="3" />
+           <constructor-arg value="Telangana" index="4" />
+           <constructor-arg value="500088" index="5" />
+           
+          <!--  <property name="roadNo">
+           <value>23</value>
+            </property>
+             <property name="street">
+           <value>Ghandi Nagar</value>
+            </property>
+             <property name="landmark">
+           <value>Hanuman Temple</value>
+            </property>
+             <property name="city">
+           <value>Hyderabad</value>
+            </property>
+             <property name="state">
+           <value>Telangana</value>
+            </property>
+             <property name="pincode">
+           <value>500088</value>
+            </property> -->
+           
+           
+           </bean>
+           
+           
+           <bean  name="student" class="com.coders.Spring_Project_1.Student">
+           
+           <property name="id">
+           <value>1</value>
+           </property>  
+           
+            <property name="name">
+           <value>Pavan Teja</value>
+           </property> 
+           
+             <property name="age">
+           <value>23</value>
+           </property> 
+           
+          <property name="adress"> <ref bean="adress"/>  </property>
+           
+           
+           
+           </bean>
+
+</beans>

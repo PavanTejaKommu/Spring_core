@@ -1,0 +1,12 @@
+package com.coders.Spring_Project_1;
+
+public class Adress {
+  String roadNo;
+  String street;
+  String landmark;
+  String city;
+  String state;
+  String pincode;
+  
+
+}

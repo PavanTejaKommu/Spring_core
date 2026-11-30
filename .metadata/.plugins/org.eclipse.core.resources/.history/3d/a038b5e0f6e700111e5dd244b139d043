@@ -1,0 +1,20 @@
+package com.coders.App;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import com.student.Student;
+
+/**
+ * Hello world!
+ *
+ */
+public class App {
+	public static void main(String[] args) {
+		System.out.println("Hello World!");
+		
+		ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("com/config/config.xml");
+		Student student =(Student)context.getBean(Student.class);
+		System.out.println("Student object Created ");
+		context.close();
+	}
+}
