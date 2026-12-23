@@ -1,13 +1,23 @@
 package com.student;
 
-import com.addres.Adress;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
 
+import com.addres.Adress;
+@Component
 public class Student {
 	
 	int id;
 	String name;
 	int marks;
+	@Autowired
 	Adress add;
+	
+	
+//	public Student(Adress add) {
+//		super();
+//		this.add = add;
+//	}
 	public int getId() {
 		return id;
 	}

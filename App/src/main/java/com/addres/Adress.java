@@ -1,5 +1,8 @@
 package com.addres;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class Adress {
 	private int  roNo;
 	private String street;
